@@ -102,8 +102,7 @@ public class Overt {
 	  public static class notificaciones {
 
 	        private String id;
-	        private String time;
-
+	        private String time;	        
 	        private notificaciones(String _Id, String _Time ) {
 
 	            id = _Id;
@@ -114,15 +113,10 @@ public class Overt {
 
 	    }
 	  
-	  class MYSQL{
+	  class MYSQL
+	  {
 		  
-		  /* String URL = "jdbc:mysql://gpcumplimiento.cl:3306/gpcumpli_enlinea?noAccessToProcedureBodies=true&autoReconnect=true&useSSL=false";
-	        String user = "gpcumpli_admin";
-	        String pwd = "30cuY2[OAgAr";*/
-		  
-		  /*static final  String URL = "jdbc:mysql://127.0.0.1:3306/gpcumpli_enlinea?noAccessToProcedureBodies=true&autoReconnect=true&useSSL=false";
-		  static final  String user = "root";
-		  static final  String pwd = "";*/
+
 		  
 			  static final  String URL = "jdbc:mysql://gpcumplimiento.cl:3306/gpcumpli_bombeosld?noAccessToProcedureBodies=true&autoReconnect=true&useSSL=false";
 			  static final  String user = "gpcumpli_admin";
@@ -170,7 +164,7 @@ public class Overt {
 	        boolean append = false;
 	        Logger logger = Logger.getLogger("etl_log");
 	        logger.setUseParentHandlers(append);
-	        String pathLog = "C:/datos/daemon_logs_update_bombeosld.log";
+	        String pathLog = "daemon_logs_update_bombeosld.log";
 	        FileHandler fhandler = new FileHandler(pathLog, true);
 
 	        try {
@@ -192,8 +186,8 @@ public class Overt {
 	        List < estaciones > estaciones = new ArrayList < estaciones > ();        
 	        Calendar fecha = Calendar.getInstance();			
 	        String date_file = String.format("%1$tY%1$tm%1$td_%1$tH%1$tM%1$tS", fecha);	                
-	        PrintWriter pw= new PrintWriter(new File("C:\\datos\\estaciones\\estaciones_"+date_file+"_bombeo_ld.csv"));
-	        StringBuilder sb=new StringBuilder();          
+	        /*PrintWriter pw= new PrintWriter(new File("C:\\datos\\estaciones\\estaciones_"+date_file+"_bombeo_ld.csv"));
+	        StringBuilder sb=new StringBuilder();*/          
 	   	    
 	       try {	    	   
 	    	
@@ -205,13 +199,13 @@ public class Overt {
 	                ResultSet rs = statement.getResultSet();
 	                while (rs.next()) {
                         
-	                	 sb.append(rs.getString(1));
-	                	 sb.append("\r\n");
+	                	 /*sb.append(rs.getString(1));
+	                	 sb.append("\r\n");*/
 	                     estaciones.add(new estaciones(rs.getString(2),rs.getString(3)));
 
 	                }
-	                pw.write(sb.toString());
-	                pw.close();
+	               /*pw.write(sb.toString());
+	                pw.close();*/
 	            }	           
 	            
 	            statement.close();
@@ -251,8 +245,8 @@ public class Overt {
 		List < lectura > lecturas = new ArrayList < lectura > ();		
 		Calendar fecha = Calendar.getInstance();		
         String date_file = String.format("%1$tY%1$tm%1$td_%1$tH%1$tM%1$tS", fecha);		
-        PrintWriter pw= new PrintWriter(new File("C:\\datos\\muestras24h\\extraccion_"+date_file+"_bombeos_ld.csv"));
-        StringBuilder sb=new StringBuilder();        
+        /*PrintWriter pw= new PrintWriter(new File("C:\\datos\\muestras24h\\extraccion_"+date_file+"_bombeos_ld.csv"));
+        StringBuilder sb=new StringBuilder();*/        
 		/**************************************************************/
         System.out.println(" for " + (estaciones.size()) + " tags..");		
 		/**************************************************************/		
@@ -265,7 +259,7 @@ public class Overt {
 	    String connectionUrl = URL + database + user + pwd;	  
 	    logger.info(" > ="+ dateInit +" & < ="+ dateFinish );    
 		
-	     sb.append("Estacion");
+	     /*sb.append("Estacion");
     	 sb.append(",");
     	 sb.append("DateTime");
     	 sb.append(",");
@@ -280,7 +274,7 @@ public class Overt {
     	 sb.append("Temperatura");  
     	 sb.append(",");
     	 sb.append("Caudal");  
-    	 sb.append("\r\n");	      	 
+    	 sb.append("\r\n");	 */     	 
 
 	    	
 	   try {
@@ -295,7 +289,7 @@ public class Overt {
                 while (rs.next())
                 {
                 	
-                	 sb.append(rs.getString(1));
+                	 /*sb.append(rs.getString(1));
                 	 sb.append(",");
                 	 sb.append(rs.getString(2));
                 	 sb.append(",");
@@ -310,15 +304,15 @@ public class Overt {
                 	 sb.append(rs.getString(7));
                 	 sb.append(",");
                 	 sb.append(rs.getString(8));
-                	 sb.append("\r\n");                    
+                	 sb.append("\r\n");     */               
                 	 lecturas.add(new lectura(rs.getString(1), rs.getString(2), rs.getString(3), rs.getString(4), rs.getString(5), rs.getString(6), rs.getString(7),rs.getString(8)));                   
                      encountered++;
                 }
                
                 System.out.println(" for " +estaciones.get(i).nombre + " >" +estaciones.get(i).time  + " & <"+ Utils.get_date_now()+" Process => " + Utils.percentage(i, estaciones.size() - 1) + " Result => " + encountered);
             }
-            pw.write(sb.toString());
-            pw.close();
+            /*pw.write(sb.toString());
+            pw.close();*/
             con.close();
             System.out.println("Connection with database SQL Server is closed");
         } catch (Exception e) {
@@ -453,14 +447,14 @@ public class Overt {
 		 System.out.println("Alarma activa hace..."+minutes +" minutos");
 		 if(minutes>120)
 		 {
-			 SendMail.send_msg("Alarma - Monitoreo en Línea - MLCC - PDBLD", "No se han volcado datos desde hace "+minutes+" minutos en el servidor de Monitoreo. \nPlease, DO NOT answer this message, it is an automatic sending");  
-			 logger.info("Alarma - Monitoreo en Línea - MLCC" );
+			 SendMail.send_msg("Alarma - Monitoreo en Lï¿½nea - MLCC - PDBLD", "No se han volcado datos desde hace "+minutes+" minutos en el servidor de Monitoreo. \nPlease, DO NOT answer this message, it is an automatic sending");  
+			 logger.info("Alarma - Monitoreo en Lï¿½nea - MLCC" );
 					
 		 }
 		 else
 		 {
-			 System.out.println("Alarma - Monitoreo en Línea - MLCC [email no sent]");
-			 logger.info("Alarma - Monitoreo en Línea - MLCC [email no sent]" );
+			 System.out.println("Alarma - Monitoreo en Lï¿½nea - MLCC [email no sent]");
+			 logger.info("Alarma - Monitoreo en Lï¿½nea - MLCC [email no sent]" );
 			
 		 }	
 
