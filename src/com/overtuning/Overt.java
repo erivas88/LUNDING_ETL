@@ -1,11 +1,9 @@
 package com.overtuning;
 import java.io.BufferedReader;
-import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
-import java.io.PrintWriter;
 import java.io.Reader;
 import java.net.URL;
 import java.nio.charset.Charset;
@@ -84,6 +82,15 @@ public class Overt {
 
 	    }
 	  
+	  public class ConsoleColorExample {
+		  
+		    public static final String ANSI_RESET = "\u001B[0m";
+		    public static final String ANSI_RED = "\u001B[31m";
+		    public static final String ANSI_GREEN = "\u001B[32m";
+		    public static final String ANSI_YELLOW = "\u001B[33m";
+		  
+	  }
+	  
 	  public static class estaciones {
 
 	        private String nombre;
@@ -106,33 +113,33 @@ public class Overt {
 	        private notificaciones(String _Id, String _Time ) {
 
 	            id = _Id;
-	            time =_Time;
-	            
+	            time =_Time;	            
 
 	        }
 
-	    }
-	  
-	  class MYSQL
-	  {
-		  
-
-		  
-			  static final  String URL = "jdbc:mysql://gpcumplimiento.cl:3306/gpcumpli_bombeosld?noAccessToProcedureBodies=true&autoReconnect=true&useSSL=false";
-			  static final  String user = "gpcumpli_admin";
-			  static final  String pwd = "30cuY2[OAgAr";		  
-			  static final  String clase="com.mysql.jdbc.Driver";
-	   }
-	  
-	 
+	    } 	
+	  	 
 	public static void main(String[] args) throws SecurityException, IOException ,JSONException {
 		// TODO Auto-generated method stub	
 		 
-		 System.out.println("Script for load entries...");		 
-		 configure_logs();
-		 url_update();
-		 get_estaciones_monitoreo();
+		
+		 
+		 try 
+		 {
+			 System.out.println("Script for load entries...");
+			 configure_logs();
+			 url_update();
+			 get_estaciones_monitoreo();
+			 
+		 }catch (Exception e)
+		 {
+	        
+	    	System.out.println("ERROR: "+e);
+	    	
+	     }
 	}
+		 
+		
 	
 	
 	private static void url_update() throws IOException
@@ -141,13 +148,13 @@ public class Overt {
 		 
 		 logger.info("Starting ...");
 		 try {
-			    System.out.println("Connecting to Web Service...");
+			    System.out.println(ConsoleColorExample.ANSI_YELLOW+"### Conectando a Servicio WEB...###"+ConsoleColorExample.ANSI_RESET);
 			    logger.info("Connecting to web service...");
-			    String url ="https://gpcumplimiento.cl/bombeosld/backend/ultimas_lecturas.php";		
+			    String url = Credenciales.URL.URL;
 			    JSONObject json = readJsonFromUrl(url);
 			    String op1=((String)json.get("estatus"));
 			    logger.info("Reply from Web Service : "+op1);
-			    System.out.println("Web Service Status : "+op1);
+			    System.out.println("\n Web Service Status : "+op1+"\n");
 			   
 		    } catch (Exception e){
 		        
@@ -164,7 +171,7 @@ public class Overt {
 	        boolean append = false;
 	        Logger logger = Logger.getLogger("etl_log");
 	        logger.setUseParentHandlers(append);
-	        String pathLog = "daemon_logs_update_bombeosld.log";
+	        String pathLog = "dat_etl.log";
 	        FileHandler fhandler = new FileHandler(pathLog, true);
 
 	        try {
@@ -185,27 +192,24 @@ public class Overt {
 		    Logger logger = Logger.getLogger("etl_log");
 	        List < estaciones > estaciones = new ArrayList < estaciones > ();        
 	        Calendar fecha = Calendar.getInstance();			
-	        String date_file = String.format("%1$tY%1$tm%1$td_%1$tH%1$tM%1$tS", fecha);	                
-	        /*PrintWriter pw= new PrintWriter(new File("C:\\datos\\estaciones\\estaciones_"+date_file+"_bombeo_ld.csv"));
-	        StringBuilder sb=new StringBuilder();*/          
+	        String date_file = String.format("%1$tY%1$tm%1$td_%1$tH%1$tM%1$tS", fecha);               
+	      
 	   	    
 	       try {	    	   
-	    	
-	            Class.forName(MYSQL.clase);
-	            Connection connection = DriverManager.getConnection(MYSQL.URL, MYSQL.user, MYSQL.pwd);
+	    	    System.out.println(ConsoleColorExample.ANSI_YELLOW+"### Conectando a MLCCSMADATA...###"+ConsoleColorExample.ANSI_RESET+"\n");
+	            Class.forName(Credenciales.MYSQL.clase);
+	            Connection connection = DriverManager.getConnection(Credenciales.MYSQL.URL, Credenciales.MYSQL.user, Credenciales.MYSQL.pwd);
 	            CallableStatement statement = connection.prepareCall("{call ultimas_lecturas()}");
 	            boolean hasResults = statement.execute();
 	            if (hasResults) {
 	                ResultSet rs = statement.getResultSet();
 	                while (rs.next()) {
                         
-	                	 /*sb.append(rs.getString(1));
-	                	 sb.append("\r\n");*/
+	                	
 	                     estaciones.add(new estaciones(rs.getString(2),rs.getString(3)));
 
 	                }
-	               /*pw.write(sb.toString());
-	                pw.close();*/
+	            
 	            }	           
 	            
 	            statement.close();
@@ -223,7 +227,7 @@ public class Overt {
 	        if(estaciones.size()>0)
 	        {  
 	        	
-	        	  /*System.out.println("Searching entries for " + (estaciones.size()) + " tags..");	 */       	
+	         	
 	        	  busqueda_lecturas(estaciones);
 	        	  
 	        }
@@ -245,8 +249,7 @@ public class Overt {
 		List < lectura > lecturas = new ArrayList < lectura > ();		
 		Calendar fecha = Calendar.getInstance();		
         String date_file = String.format("%1$tY%1$tm%1$td_%1$tH%1$tM%1$tS", fecha);		
-        /*PrintWriter pw= new PrintWriter(new File("C:\\datos\\muestras24h\\extraccion_"+date_file+"_bombeos_ld.csv"));
-        StringBuilder sb=new StringBuilder();*/        
+       
 		/**************************************************************/
         System.out.println(" for " + (estaciones.size()) + " tags..");		
 		/**************************************************************/		
@@ -257,25 +260,7 @@ public class Overt {
 	    String SQL;
 	    /**********************************************************/	    
 	    String connectionUrl = URL + database + user + pwd;	  
-	    logger.info(" > ="+ dateInit +" & < ="+ dateFinish );    
-		
-	     /*sb.append("Estacion");
-    	 sb.append(",");
-    	 sb.append("DateTime");
-    	 sb.append(",");
-    	 sb.append("Caudal");
-    	 sb.append(",");
-    	 sb.append("Conductividad");
-    	 sb.append(",");
-    	 sb.append("Nivel");
-    	 sb.append(",");
-    	 sb.append("pH");
-    	 sb.append(",");
-    	 sb.append("Temperatura");  
-    	 sb.append(",");
-    	 sb.append("Caudal");  
-    	 sb.append("\r\n");	 */     	 
-
+	    logger.info(" > ="+ dateInit +" & < ="+ dateFinish ); 
 	    	
 	   try {
             Class.forName(Credenciales.SQLSERVER.clase);
@@ -289,32 +274,16 @@ public class Overt {
                 while (rs.next())
                 {
                 	
-                	 /*sb.append(rs.getString(1));
-                	 sb.append(",");
-                	 sb.append(rs.getString(2));
-                	 sb.append(",");
-                	 sb.append(rs.getString(3));
-                	 sb.append(",");
-                	 sb.append(rs.getString(4));
-                	 sb.append(",");
-                	 sb.append(rs.getString(5));
-                	 sb.append(",");
-                	 sb.append(rs.getString(6));
-                	 sb.append(",");
-                	 sb.append(rs.getString(7));
-                	 sb.append(",");
-                	 sb.append(rs.getString(8));
-                	 sb.append("\r\n");     */               
+                 
                 	 lecturas.add(new lectura(rs.getString(1), rs.getString(2), rs.getString(3), rs.getString(4), rs.getString(5), rs.getString(6), rs.getString(7),rs.getString(8)));                   
                      encountered++;
                 }
                
-                System.out.println(" for " +estaciones.get(i).nombre + " >" +estaciones.get(i).time  + " & <"+ Utils.get_date_now()+" Process => " + Utils.percentage(i, estaciones.size() - 1) + " Result => " + encountered);
+                System.out.println(ConsoleColorExample.ANSI_GREEN +" Process => " + Utils.percentage(i, estaciones.size() - 1)+ " |  for " +estaciones.get(i).nombre + " > " +estaciones.get(i).time  + " & <"+ Utils.get_date_now()+ " | Result => " + encountered);
             }
-            /*pw.write(sb.toString());
-            pw.close();*/
+           
             con.close();
-            System.out.println("Connection with database SQL Server is closed");
+            System.out.println(ConsoleColorExample.ANSI_RESET +"\n Connection with database SQL Server is closed");
         } catch (Exception e) {
         	
            logger.severe("error connection to MLCC database server " + e);
@@ -453,8 +422,8 @@ public class Overt {
 		 }
 		 else
 		 {
-			 System.out.println("Alarma - Monitoreo en L�nea - MLCC [email no sent]");
-			 logger.info("Alarma - Monitoreo en L�nea - MLCC [email no sent]" );
+			 System.out.println("Alarma - Monitoreo en Linea - MLCC [email no sent]");
+			 logger.info("Alarma - Monitoreo en Linea - MLCC [email no sent]" );
 			
 		 }	
 
@@ -468,16 +437,15 @@ public class Overt {
 	        int errores = 0;	        
 	        
 	        try {
-
+	        	System.out.println(ConsoleColorExample.ANSI_YELLOW+"### Conectando a GPCUMPLIMIENTO...###"+ConsoleColorExample.ANSI_RESET);
 	            Class.forName(Credenciales.MYSQL.clase);
-	            Connection connection = DriverManager.getConnection(Credenciales.MYSQL.URL,Credenciales.MYSQL.user, Credenciales.MYSQL.pwd);
-	            /*Connection connection = DriverManager.getConnection(MYSQL.URL, MYSQL.user, MYSQL.pwd);*/
+	            Connection connection = DriverManager.getConnection(Credenciales.MYSQL.URL,Credenciales.MYSQL.user, Credenciales.MYSQL.pwd);	    
 	            logger.info("transforming & sending data encountered to gpserver...");         
 	            CallableStatement statement = connection.prepareCall("{call db_insert(?, ?, ?, ?, ?, ? ,?, ?, ?)}");           
 	      
 	            for (int i = 0; i <= lecturas.size() - 1; i++) {
                         /***********************************************************************************************************************************/
-		                /**/System.out.println("processing... " + i + " of " + (lecturas.size() - 1) + " tasks " + Utils.percentage(i, lecturas.size() - 1));              
+		                /**/System.out.println(ConsoleColorExample.ANSI_YELLOW+" Processing... " + i + " of " + (lecturas.size() - 1) + " tasks  |" + Utils.percentage(i, lecturas.size() - 1));              
 		                /***********************************************************************************************************************************/
 		                statement.setString(1, lecturas.get(i).estacion);
 		                statement.setString(2, Utils.get_date_lector());
@@ -503,7 +471,7 @@ public class Overt {
 
 	            }
 	            
-	            logger.info("Stored procedure called successfully!");
+	            logger.info(ConsoleColorExample.ANSI_RESET+"Stored procedure called successfully!");
 	            statement.close();
 	            logger.info("connection with gp database is closed.. ");
 	            System.out.println("Stored procedure called successfully!");
@@ -529,7 +497,6 @@ public class Overt {
 	            
 	        }
 
-	      /* SendMail.send_msg("extract-etl", "data was sent successfully.." ); */
 	    }
 	 
 		 public static void show_data_server(List < lectura > lecturas)

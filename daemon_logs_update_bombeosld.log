@@ -1,0 +1,12 @@
+31/05/2023 12:12:29.450 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+31/05/2023 12:12:29.455 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+31/05/2023 12:12:30.672 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+31/05/2023 12:12:32.876 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-05-31 00:00:00 & < =2023-05-31 12:12:32
+31/05/2023 12:13:00.771 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 17
+31/05/2023 12:13:02.076 - [com.overtuning.Overt.load_remote_server] - [INFO] - transforming & sending data encountered to gpserver...
+31/05/2023 12:13:07.047 - [com.overtuning.Overt.load_remote_server] - [INFO] - Stored procedure called successfully!
+31/05/2023 12:13:07.047 - [com.overtuning.Overt.load_remote_server] - [INFO] - connection with gp database is closed.. 
+31/05/2023 12:13:07.047 - [com.overtuning.Overt.load_remote_server] - [INFO] - data was sent successfully..
+31/05/2023 12:13:07.048 - [com.overtuning.Overt.load_remote_server] - [INFO] - Bye ;) 
+31/05/2023 12:13:08.470 - [com.overtuning.Overt.eliminar_notificaciones] - [INFO] - Eliminadas Notificaciones
+31/05/2023 12:13:08.471 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
