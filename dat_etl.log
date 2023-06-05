@@ -1,0 +1,235 @@
+01/06/2023 08:39:59.820 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 08:39:59.824 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 08:40:01.995 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 08:40:04.167 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 08:40:04
+01/06/2023 08:40:32.353 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 08:40:32.353 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 08:40:33.455 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - Activando notificacion en BD
+01/06/2023 08:40:34.563 - [com.overtuning.Overt.crear_notificacion] - [INFO] - Notificacion
+01/06/2023 08:40:34.564 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 08:43:51.123 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 08:43:51.127 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 08:43:52.687 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 08:43:54.909 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 08:43:54
+01/06/2023 08:44:51.775 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 08:44:51.782 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 08:44:52.912 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 08:44:55.349 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 08:44:55
+01/06/2023 08:45:23.978 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 08:45:23.979 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 08:45:26.098 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-01 08:40:34.0
+01/06/2023 08:45:26.118 - [com.overtuning.Overt.returminutes] - [INFO] - Alarma - Monitoreo en L�nea - MLCC [email no sent]
+01/06/2023 08:45:26.119 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 08:50:15.251 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 08:50:15.254 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 08:50:16.815 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 08:50:19.014 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 08:50:19
+01/06/2023 08:50:57.169 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 08:50:57.170 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 08:50:58.273 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - Activando notificacion en BD
+01/06/2023 08:50:59.373 - [com.overtuning.Overt.crear_notificacion] - [INFO] - Notificacion
+01/06/2023 08:50:59.373 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 08:52:27.907 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 08:52:27.912 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 08:52:29.455 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 08:52:31.532 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 08:52:31
+01/06/2023 08:53:09.279 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 08:53:09.280 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 08:53:10.381 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-01 08:50:59.0
+01/06/2023 08:53:10.399 - [com.overtuning.Overt.returminutes] - [INFO] - Alarma - Monitoreo en L�nea - MLCC [email no sent]
+01/06/2023 08:53:10.399 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 09:00:22.620 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 09:00:22.624 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 09:00:24.203 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 09:00:26.335 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 09:00:26
+01/06/2023 09:01:05.628 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 59
+01/06/2023 09:01:06.623 - [com.overtuning.Overt.load_remote_server] - [INFO] - transforming & sending data encountered to gpserver...
+01/06/2023 09:01:21.018 - [com.overtuning.Overt.load_remote_server] - [INFO] - Stored procedure called successfully!
+01/06/2023 09:01:21.019 - [com.overtuning.Overt.load_remote_server] - [INFO] - connection with gp database is closed.. 
+01/06/2023 09:01:21.020 - [com.overtuning.Overt.load_remote_server] - [INFO] - data was sent successfully..
+01/06/2023 09:01:21.021 - [com.overtuning.Overt.load_remote_server] - [INFO] - Bye ;) 
+01/06/2023 09:01:22.408 - [com.overtuning.Overt.eliminar_notificaciones] - [INFO] - Eliminadas Notificaciones
+01/06/2023 09:01:22.408 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 09:04:51.313 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 09:04:51.317 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 09:04:52.322 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 09:04:55.215 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 09:04:55
+01/06/2023 09:05:53.900 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 09:05:53.901 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 09:05:54.968 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - Activando notificacion en BD
+01/06/2023 09:05:56.074 - [com.overtuning.Overt.crear_notificacion] - [INFO] - Notificacion
+01/06/2023 09:05:56.075 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 09:10:13.408 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 09:10:13.413 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 09:10:14.985 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 09:10:17.440 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 09:10:17
+01/06/2023 09:10:55.404 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 09:10:55.404 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 09:10:56.513 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-01 09:05:55.0
+01/06/2023 09:10:56.529 - [com.overtuning.Overt.returminutes] - [INFO] - Alarma - Monitoreo en Linea - MLCC [email no sent]
+01/06/2023 09:10:56.529 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 09:50:42.148 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 09:50:42.152 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 09:50:43.734 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 09:50:46.232 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 09:50:46
+01/06/2023 09:51:25.401 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 09:51:25.401 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 09:51:26.518 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-01 09:05:55.0
+01/06/2023 09:51:26.533 - [com.overtuning.Overt.returminutes] - [INFO] - Alarma - Monitoreo en Linea - MLCC [email no sent]
+01/06/2023 09:51:26.533 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 10:24:23.651 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 10:24:23.656 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 10:24:24.784 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 10:24:27.475 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 10:24:27
+01/06/2023 10:38:55.993 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 10:38:55.997 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 10:38:55.998 - [com.overtuning.Overt.url_update] - [SEVERE] - impossible to resolve url java.net.MalformedURLException: unknown protocol: jdbc
+01/06/2023 10:38:58.174 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 10:38:58
+01/06/2023 10:38:59.788 - [com.overtuning.Overt.busqueda_lecturas] - [SEVERE] - error connection to MLCC database server com.microsoft.sqlserver.jdbc.SQLServerException: Invalid object name 'dbo.PozosSMA_tores'.
+01/06/2023 10:39:21.152 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 10:39:21.153 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 10:39:22.597 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-01 10:32:05.0
+01/06/2023 10:39:22.601 - [com.overtuning.Overt.returminutes] - [INFO] - Alarma - Monitoreo en Linea - MLCC [email no sent]
+01/06/2023 10:39:22.601 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 10:40:54.553 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 10:40:54.557 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 10:40:56.091 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 10:40:58.268 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 10:40:58
+01/06/2023 10:40:59.284 - [com.overtuning.Overt.busqueda_lecturas] - [SEVERE] - error connection to MLCC database server com.microsoft.sqlserver.jdbc.SQLServerException: Invalid object name 'dbo.PozosSMA_tores'.
+01/06/2023 10:41:19.843 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 10:41:19.844 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 10:41:20.951 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-01 10:32:05.0
+01/06/2023 10:41:20.956 - [com.overtuning.Overt.returminutes] - [INFO] - Alarma - Monitoreo en Linea - MLCC [email no sent]
+01/06/2023 10:41:20.957 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 10:47:49.892 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 10:47:49.896 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 10:47:52.452 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 10:47:54.871 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 10:47:54
+01/06/2023 10:48:32.708 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 10:48:32.709 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 10:48:33.818 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-01 10:32:05.0
+01/06/2023 10:48:33.832 - [com.overtuning.Overt.returminutes] - [INFO] - Alarma - Monitoreo en Linea - MLCC [email no sent]
+01/06/2023 10:48:33.833 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 10:52:45.595 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 10:52:45.600 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 10:52:47.183 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 10:52:50.078 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 10:52:50
+01/06/2023 10:53:57.414 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 10:53:57.418 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 10:53:58.689 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 10:54:01.787 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 10:54:01
+01/06/2023 10:55:44.429 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 10:55:44.433 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 10:55:45.512 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 10:55:47.987 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 10:55:47
+01/06/2023 10:56:12.976 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 10:56:12.980 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 10:56:14.028 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 10:56:17.287 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 10:56:17
+01/06/2023 10:56:46.098 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 10:56:46.102 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 10:56:47.135 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 10:56:49.268 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 10:56:49
+01/06/2023 10:57:27.043 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 10:57:27.043 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 10:57:28.490 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-01 10:32:05.0
+01/06/2023 10:57:28.507 - [com.overtuning.Overt.returminutes] - [INFO] - Alarma - Monitoreo en Linea - MLCC [email no sent]
+01/06/2023 10:57:28.507 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 10:59:45.426 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 10:59:45.430 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 10:59:47.230 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 10:59:49.410 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 10:59:49
+01/06/2023 11:00:27.081 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 11:00:27.082 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 11:00:28.205 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-01 10:32:05.0
+01/06/2023 11:00:28.219 - [com.overtuning.Overt.returminutes] - [INFO] - Alarma - Monitoreo en Linea - MLCC [email no sent]
+01/06/2023 11:00:28.219 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 11:03:59.965 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 11:03:59.969 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 11:04:01.554 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 11:04:03.779 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 11:04:03
+01/06/2023 11:04:41.575 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 11:04:41.575 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 11:04:42.696 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-01 10:32:05.0
+01/06/2023 11:04:42.711 - [com.overtuning.Overt.returminutes] - [INFO] - Alarma - Monitoreo en Linea - MLCC [email no sent]
+01/06/2023 11:04:42.711 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 11:05:30.205 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 11:05:30.209 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 11:05:31.278 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 11:05:33.712 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 11:05:33
+01/06/2023 11:07:25.490 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 11:07:25.490 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 11:07:26.561 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-01 10:32:05.0
+01/06/2023 11:07:26.578 - [com.overtuning.Overt.returminutes] - [INFO] - Alarma - Monitoreo en Linea - MLCC [email no sent]
+01/06/2023 11:07:26.579 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 11:12:16.994 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 11:12:16.998 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 11:12:18.610 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 11:12:20.906 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 11:12:20
+01/06/2023 11:12:59.168 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 59
+01/06/2023 11:13:00.224 - [com.overtuning.Overt.load_remote_server] - [INFO] - transforming & sending data encountered to gpserver...
+01/06/2023 11:13:16.292 - [com.overtuning.Overt.load_remote_server] - [INFO] - Stored procedure called successfully!
+01/06/2023 11:13:16.293 - [com.overtuning.Overt.load_remote_server] - [INFO] - connection with gp database is closed.. 
+01/06/2023 11:13:16.294 - [com.overtuning.Overt.load_remote_server] - [INFO] - data was sent successfully..
+01/06/2023 11:13:16.295 - [com.overtuning.Overt.load_remote_server] - [INFO] - Bye ;) 
+01/06/2023 11:13:17.367 - [com.overtuning.Overt.eliminar_notificaciones] - [INFO] - Eliminadas Notificaciones
+01/06/2023 11:13:17.368 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+01/06/2023 11:16:42.561 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 11:16:42.566 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 11:16:44.234 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 11:16:46.686 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 11:16:46
+01/06/2023 11:17:24.035 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 11:17:24.041 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 11:17:25.106 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 11:17:27.903 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 11:17:27
+01/06/2023 11:17:54.804 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 11:17:54.809 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 11:17:55.841 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 11:17:58.913 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 11:17:58
+01/06/2023 11:18:56.981 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+01/06/2023 11:18:56.987 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+01/06/2023 11:18:57.962 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+01/06/2023 11:19:00.104 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-01 00:00:00 & < =2023-06-01 11:19:00
+01/06/2023 11:19:38.405 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+01/06/2023 11:19:38.406 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+01/06/2023 11:19:39.833 - [com.overtuning.Overt.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-01 11:17:37.0
+01/06/2023 11:19:39.846 - [com.overtuning.Overt.returminutes] - [INFO] - Alarma - Monitoreo en Linea - MLCC [email no sent]
+01/06/2023 11:19:39.846 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+05/06/2023 09:29:58.978 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+05/06/2023 09:29:58.984 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+05/06/2023 09:30:00.283 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+05/06/2023 09:30:02.531 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-05 00:00:00 & < =2023-06-05 09:30:02
+05/06/2023 09:30:39.287 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+05/06/2023 09:30:39.288 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+05/06/2023 09:30:40.407 - [com.overtuning.Notificaciones.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-05 09:17:39.0
+05/06/2023 09:30:40.408 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+05/06/2023 09:34:53.826 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+05/06/2023 09:34:53.830 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+05/06/2023 09:34:54.856 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+05/06/2023 09:34:57.059 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] -  > =2023-06-05 00:00:00 & < =2023-06-05 09:34:57
+05/06/2023 09:37:55.315 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+05/06/2023 09:37:55.316 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+05/06/2023 09:37:56.422 - [com.overtuning.Notificaciones.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-05 09:17:39.0
+05/06/2023 09:37:56.444 - [com.overtuning.Notificaciones.returminutes] - [INFO] - Alarma - Monitoreo en Linea - MLCC [email no sent]
+05/06/2023 09:37:56.444 - [com.overtuning.Overt.busqueda_lecturas] - [INFO] - finish
+05/06/2023 10:14:01.198 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+05/06/2023 10:14:01.202 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+05/06/2023 10:14:02.674 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+05/06/2023 10:14:04.796 - [com.overtuning.Extraccion.busqueda_lecturas] - [INFO] -  > =2023-06-05 00:00:00 & < =2023-06-05 10:14:04
+05/06/2023 10:18:11.324 - [com.overtuning.Extraccion.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 59
+05/06/2023 10:18:12.326 - [com.overtuning.Overt.load_remote_server] - [INFO] - transforming & sending data encountered to gpserver...
+05/06/2023 10:18:26.627 - [com.overtuning.Overt.load_remote_server] - [INFO] - [0mStored procedure called successfully!
+05/06/2023 10:18:26.628 - [com.overtuning.Overt.load_remote_server] - [INFO] - connection with gp database is closed.. 
+05/06/2023 10:18:26.628 - [com.overtuning.Overt.load_remote_server] - [INFO] - data was sent successfully..
+05/06/2023 10:18:26.629 - [com.overtuning.Overt.load_remote_server] - [INFO] - Bye ;) 
+05/06/2023 10:18:27.737 - [com.overtuning.Notificaciones.eliminar_notificaciones] - [INFO] - Eliminadas Notificaciones
+05/06/2023 10:18:27.738 - [com.overtuning.Extraccion.busqueda_lecturas] - [INFO] - finish
+05/06/2023 10:45:06.478 - [com.overtuning.Overt.url_update] - [INFO] - Starting ...
+05/06/2023 10:45:06.482 - [com.overtuning.Overt.url_update] - [INFO] - Connecting to web service...
+05/06/2023 10:45:08.044 - [com.overtuning.Overt.url_update] - [INFO] - Reply from Web Service : ok
+05/06/2023 10:45:10.285 - [com.overtuning.Extraccion.busqueda_lecturas] - [INFO] -  > =2023-06-05 00:00:00 & < =2023-06-05 10:45:10
+05/06/2023 10:45:46.952 - [com.overtuning.Extraccion.busqueda_lecturas] - [INFO] - total entries encountered in mlcc database : 0
+05/06/2023 10:45:46.953 - [com.overtuning.Extraccion.busqueda_lecturas] - [INFO] - Activando sistema de notificaciones 
+05/06/2023 10:45:48.677 - [com.overtuning.Notificaciones.buscar_notificaciones] - [INFO] - notificacion activa desde las 2023-06-05 10:32:04.0
+05/06/2023 10:45:48.705 - [com.overtuning.Notificaciones.returminutes] - [INFO] - Alarma - Monitoreo en Linea - MLCC [email no sent]
+05/06/2023 10:45:48.705 - [com.overtuning.Extraccion.busqueda_lecturas] - [INFO] - finish
