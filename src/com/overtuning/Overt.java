@@ -1,5 +1,10 @@
 package com.overtuning;
 import java.io.BufferedReader;
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.net.HttpURLConnection;
+import java.net.URL;
 import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.InputStream;
@@ -123,8 +128,9 @@ public class Overt {
         try {
             System.out.println("Script for load entries...");
             configure_logs();
-            url_update();
-            Transferencia.get_estaciones_monitoreo();
+           /* url_update();*/            
+           /* process_url();*/
+           /* Transferencia.get_estaciones_monitoreo();*/
 
         } catch (Exception e) {
 
@@ -132,6 +138,51 @@ public class Overt {
 
         }
     }
+    
+    private static void process_url() throws IOException {
+    	
+    	
+String urlString = "https://webservice.gpcumplimiento.cl/"; // URL del servicio que devuelve el JSON
+        
+        try {
+            // Crear una URL a partir de la cadena de URL
+            URL url = new URL(urlString);
+            
+            // Abrir la conexión HTTP
+            HttpURLConnection connection = (HttpURLConnection) url.openConnection();
+            
+            // Establecer el método de solicitud a GET
+            connection.setRequestMethod("GET");
+            
+            // Obtener la respuesta del servidor
+            int responseCode = connection.getResponseCode();
+            
+            if (responseCode == HttpURLConnection.HTTP_OK) {
+                // Leer la respuesta del servidor
+                BufferedReader in = new BufferedReader(new InputStreamReader(connection.getInputStream()));
+                String inputLine;
+                StringBuilder response = new StringBuilder();
+                
+                while ((inputLine = in.readLine()) != null) {
+                    response.append(inputLine);
+                }
+                
+                in.close();
+                
+                // Imprimir la respuesta JSON
+                System.out.println(response.toString());
+            } else {
+                System.out.println("Error en la solicitud. Código de respuesta: " + responseCode);
+            }
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    	
+    	
+    	
+    	
+    }
+    
 
 
     private static void url_update() throws IOException {
@@ -159,7 +210,7 @@ public class Overt {
         boolean append = false;
         Logger logger = Logger.getLogger("etl_log");
         logger.setUseParentHandlers(append);
-        String pathLog = "dat_etl.log";
+        String pathLog = Credenciales.LOGS.PATH_w;
         FileHandler fhandler = new FileHandler(pathLog, true);
         try {
 
@@ -172,15 +223,12 @@ public class Overt {
             logger.info("error generating LOGS");
         }
 
-    }   
-   
+    }     
     public java.sql.Date convertJavaDateToSqlDate(java.util.Date date) {
 
         return new java.sql.Date(date.getTime());
 
     }
-    
-
     public static void show_data_server(List < lectura > lecturas) {
         for (int i = 0; i <= lecturas.size() - 1; i++) {
 

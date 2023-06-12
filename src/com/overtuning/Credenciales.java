@@ -24,6 +24,13 @@ public class Credenciales {
       class URL
       {
     	      static final  String URL = "https://gpcumplimiento.cl/bombeosld/backend/ultimas_lecturas.php";
+    	      static final  String REST = "https://webservice.gpcumplimiento.cl/";
+      }
+      class LOGS
+      {
+    	   static final  String PATH_w = "C:\\datos\\data.log"; //for windows
+    	   static final  String PATH_l = ""; //for linux ?
+    	   
       }
 
 }
