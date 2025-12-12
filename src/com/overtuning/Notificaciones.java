@@ -22,7 +22,7 @@ public class Notificaciones {
             Class.forName(Credenciales.MYSQL.clase);
             Connection connection = DriverManager.getConnection(Credenciales.MYSQL.URL, Credenciales.MYSQL.user, Credenciales.MYSQL.pwd);
             Statement stmt = connection.createStatement();
-            SQL = " insert into notificaciones (notificacion_time) values ('" + Utils.get_date_now() + "')";
+            SQL = " insert into notificaciones (notificacion_time) values ('" + Utils.get_date_cl() + "')";
             int rs = stmt.executeUpdate(SQL);
         } catch (Exception e) {
             System.out.println("error al intentar grabar notificacion " + e);
@@ -90,7 +90,7 @@ public class Notificaciones {
     public static void returminutes(String timedb) throws ParseException {
         Logger logger = Logger.getLogger("etl_log");
         java.util.Date date1 = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss").parse(timedb);
-        java.util.Date date2 = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss").parse(Utils.get_date_now());
+        java.util.Date date2 = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss").parse(Utils.get_date_cl());
         System.out.println(date1);
         System.out.println(date2);
         long milliseconds = date2.getTime() - date1.getTime();

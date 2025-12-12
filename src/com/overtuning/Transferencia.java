@@ -6,6 +6,7 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.sql.Timestamp;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.List;
@@ -17,7 +18,7 @@ import com.overtuning.Overt.lectura;
 
 public class Transferencia {
 	
-	  public static void get_estaciones_monitoreo() throws FileNotFoundException {
+	  public static void get_estaciones_monitoreo() throws FileNotFoundException, ClassNotFoundException {
 
 	        Logger logger = Logger.getLogger("etl_log");
 	        List < estaciones > estaciones = new ArrayList < estaciones > ();
@@ -31,15 +32,14 @@ public class Transferencia {
 	            boolean hasResults = statement.execute();
 	            if (hasResults) {
 	                ResultSet rs = statement.getResultSet();
-	                while (rs.next()) {
+	                while (rs.next()) 
+	                {
 
 
 	                    estaciones.add(new estaciones(rs.getString(2), rs.getString(3)));
 
 	                }
-
 	            }
-
 	            statement.close();
 	            System.out.println("Se ha obtenido la lista de estaciones");
 	            connection.close();
@@ -65,6 +65,30 @@ public class Transferencia {
 
 	    }
 	  
+	  
+	  public static void saveLog( String fechahora, int rows, String duration, String host) throws ClassNotFoundException {
+	        
+		  try {
+		        	 Class.forName(Credenciales.MYSQL.clase);
+			         Connection connection = DriverManager.getConnection(Credenciales.MYSQL.URL, Credenciales.MYSQL.user, Credenciales.MYSQL.pwd);
+			         CallableStatement statement = connection.prepareCall("{call saveLog(?, ?, ?, ?)}");
+		             statement.setString(1, fechahora);
+		             statement.setInt(2, rows);
+		             statement.setString(3, duration);
+		             statement.setString(4, host);
+		             statement.execute();
+	                 System.out.println("Procedimiento almacenado ejecutado correctamente.");
+	            
+	        }
+		   catch (SQLException e) {
+	            e.printStackTrace();
+	        }
+	    }
+	
+	  
+	  
+	  
+	  
 	   public static void load_remote_server(List < lectura > lecturas) {
 
 	        Logger logger = Logger.getLogger("etl_log");
@@ -88,7 +112,8 @@ public class Transferencia {
 	                statement.setString(3, lecturas.get(i).time);
 	                statement.setString(5, Utils.convert_2f(lecturas.get(i).conductividad));
 	                statement.setString(6, Utils.convert_2f(lecturas.get(i).temperatura));
-	                statement.setString(7, Utils.convert_2f(lecturas.get(i).caudal));
+	                statement.setString(7, Utils.ValidacionCaudal(lecturas.get(i).caudal));	 
+	                //statement.setFloat(7, Utils.caudal_rule(lecturas.get(i).caudal));
 	                statement.setString(8, Utils.convert_2f(lecturas.get(i).nivel));
 	                statement.setString(9, Utils.convert_2f(lecturas.get(i).volumen));
 
@@ -133,4 +158,15 @@ public class Transferencia {
 
 	    }
 
-}
+
+	
+
+	
+		// TODO Auto-generated method stub
+		
+	}
+
+
+	
+
+

@@ -33,6 +33,7 @@ import java.util.logging.Logger;
 import org.json.*;
 
 
+
 class MyFormatter extends Formatter {
 
     private static final DateFormat df = new SimpleDateFormat("dd/MM/yyyy hh:mm:ss.SSS");
@@ -71,7 +72,7 @@ public class Overt {
         public  String ph;
         public  String temperatura;
         public  String volumen;
-
+        
         public lectura(String _Estacion, String _Time, String _Caudal, String _Conductividad, String _Nivel, String _PH, String _Temperatura, String _Volumen) {
 
             estacion = _Estacion;
@@ -126,17 +127,18 @@ public class Overt {
     public static void main(String[] args) throws SecurityException, IOException, JSONException {
         // TODO Auto-generated method stub		 
         try {
-            System.out.println("Script for load entries...");
-            configure_logs();
-           /* url_update();*/            
-           /* process_url();*/
-           /* Transferencia.get_estaciones_monitoreo();*/
-
-        } catch (Exception e) {
+             System.out.println("Script for load entries...");
+             configure_logs();
+             url_update();
+             } catch (Exception e) {
 
             System.out.println("ERROR: " + e);
-
         }
+    }
+    
+    
+    private static void JsonIterator() {
+    	
     }
     
     private static void process_url() throws IOException {
@@ -145,10 +147,8 @@ public class Overt {
 String urlString = "https://webservice.gpcumplimiento.cl/"; // URL del servicio que devuelve el JSON
         
         try {
-            // Crear una URL a partir de la cadena de URL
-            URL url = new URL(urlString);
-            
-            // Abrir la conexión HTTP
+         
+            URL url = new URL(urlString);           
             HttpURLConnection connection = (HttpURLConnection) url.openConnection();
             
             // Establecer el método de solicitud a GET
@@ -171,6 +171,7 @@ String urlString = "https://webservice.gpcumplimiento.cl/"; // URL del servicio 
                 
                 // Imprimir la respuesta JSON
                 System.out.println(response.toString());
+              
             } else {
                 System.out.println("Error en la solicitud. Código de respuesta: " + responseCode);
             }
@@ -190,18 +191,22 @@ String urlString = "https://webservice.gpcumplimiento.cl/"; // URL del servicio 
         Logger logger = Logger.getLogger("etl_log");
         logger.info("Starting ...");
         try {
-            System.out.println(ConsoleColorExample.ANSI_YELLOW + "### Conectando a Servicio WEB...###" + ConsoleColorExample.ANSI_RESET);
-            logger.info("Connecting to web service...");
-            String url = Credenciales.URL.URL;
-            JSONObject json = readJsonFromUrl(url);
-            String op1 = ((String) json.get("estatus"));
-            logger.info("Reply from Web Service : " + op1);
-            System.out.println("\n Web Service Status : " + op1 + "\n");
+        	
+	            System.out.println(ConsoleColorExample.ANSI_YELLOW + "### Iniciando Extracción...###" + ConsoleColorExample.ANSI_RESET);
+	            logger.info("Starting extraction:...");
+	            Transferencia.get_estaciones_monitoreo();
+	            //String url = Credenciales.URL.URL;
+	            //JSONObject json = readJsonFromUrl(url);
+	            //String op1 = ((String) json.get("estatus"));
+	            //logger.info("Reply from Web Service : " + op1);
+	            //System.out.println("\n Web Service Status : " + op1 + "\n");
+	            //Transferencia.get_estaciones_monitoreo();
 
         } catch (Exception e) {
 
-            System.out.println("I cant resolve the URL..");
-            logger.severe("impossible to resolve url " + e);
+            System.out.println("error: "+e);
+            logger.severe("error : " + e);
+            SendMail.send_msg("ETL Warning","error : " + e);
         }
     }
 
@@ -252,6 +257,7 @@ String urlString = "https://webservice.gpcumplimiento.cl/"; // URL del servicio 
             is.close();
         }
     }
+    
     private static String readAll(Reader rd) throws IOException {
         StringBuilder sb = new StringBuilder();
         int cp;

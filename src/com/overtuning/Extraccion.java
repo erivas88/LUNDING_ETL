@@ -1,9 +1,15 @@
 package com.overtuning;
 import java.io.FileNotFoundException;
+import java.net.InetAddress;
+import java.net.URL;
+import java.net.HttpURLConnection;
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.ResultSet;
 import java.sql.Statement;
+import java.sql.Timestamp;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.List;
@@ -15,9 +21,32 @@ import com.overtuning.Overt.lectura;
 
 public class Extraccion {
 	
-	 public static void busqueda_lecturas(List < estaciones > estaciones) throws FileNotFoundException {
+	
+	
+	 public static String getPublicIP() throws Exception {
+	      
+	        URL url = new URL("http://checkip.amazonaws.com");
+	        HttpURLConnection connection = (HttpURLConnection) url.openConnection();
+	        connection.setRequestMethod("GET");
 
-	        Logger logger = Logger.getLogger("etl_log");
+	        BufferedReader reader = new BufferedReader(new InputStreamReader(connection.getInputStream()));
+	        String publicIP = reader.readLine();
+
+	        reader.close();
+	        connection.disconnect();
+
+	        return publicIP;
+	    }
+	 
+	 
+	 
+	
+	
+	
+	 public static void busqueda_lecturas(List < estaciones > estaciones) throws FileNotFoundException, ClassNotFoundException {
+
+		    long startTime = System.currentTimeMillis();
+		    Logger logger = Logger.getLogger("etl_log");
 	        String dateInit = Utils.get_date_start_today();
 	        String dateFinish = Utils.get_date_now();
 	        int encountered = 0;
@@ -32,6 +61,7 @@ public class Extraccion {
 	        String user = Credenciales.SQLSERVER.user;
 	        String pwd = Credenciales.SQLSERVER.pwd;
 	        String SQL;
+	        String publicIP = "";
 
 	        /**********************************************************/
 	        String connectionUrl = URL + database + user + pwd;
@@ -43,7 +73,8 @@ public class Extraccion {
 	            Statement stmt = con.createStatement();
 	            for (int i = 0; i <= estaciones.size() - 1; i++) {
 	                encountered = 0;
-	                SQL = "select  IDEstacion, TIMESTAMP,Caudal,Conductividad,Nivel,PH,Temperatura,VA from dbo.PozosSMA_GPConsultores  where TIMESTAMP > '" + estaciones.get(i).time + "' AND  TIMESTAMP <=  '" + Utils.get_date_now() + "' AND IDEstacion = '" + estaciones.get(i).nombre + "';";
+	                //SQL = "select  IDEstacion, TIMESTAMP,Caudal,Conductividad,Nivel,PH,Temperatura,VA from dbo.PozosSMA_GPConsultores  where TIMESTAMP > '" + estaciones.get(i).time + "' AND  TIMESTAMP <=  '" + Utils.get_date_now() + "' AND IDEstacion = '" + estaciones.get(i).nombre + "';";
+	                SQL = "select  IDEstacion, TIMESTAMP,Caudal,Conductividad,Nivel,PH,Temperatura,VA from dbo.PozosSMA_GPConsultores  where TIMESTAMP > '2024-09-09 00:00:00' AND  TIMESTAMP <=  '2024-09-11 00:00:00' AND IDEstacion = '" + estaciones.get(i).nombre + "';";
 	                ResultSet rs = stmt.executeQuery(SQL);
 	                while (rs.next()) {
 
@@ -65,6 +96,7 @@ public class Extraccion {
 	        }
 	        logger.info("total entries encountered in mlcc database : " + lecturas.size());
 	        System.out.println("total entries encountered : " + lecturas.size());
+	        
 
 	        if (lecturas.size() > 0) {
 	            
@@ -80,7 +112,28 @@ public class Extraccion {
 	        }
 	        logger.info("finish");
 	        System.out.println("finish");
-
+	       
+	        try {
+				publicIP = getPublicIP();
+			} catch (Exception e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+				publicIP = "No se pudo resolver";
+			}
+	       
+	        dateFinish = Utils.get_date_now();
+	        long endTime = System.currentTimeMillis();
+	        long executionTime = endTime - startTime;
+	        long finalExecution = (long) (executionTime / 1000.0);
+	        String executionTimeString = finalExecution + "";
+	        
+	        
+	        System.out.println("Public IP Address: " + publicIP);
+	        System.out.println("Execution Time: " + (executionTime / 1000.0) + " seconds");
+	        System.out.println("Fecha: " +  dateFinish);
+	        System.out.println("Rows: " +  lecturas.size());
+	        Transferencia.saveLog(Utils.get_date_cl(), lecturas.size(),executionTimeString , publicIP);
+	        
 
 	    }
 

@@ -1,6 +1,7 @@
 package com.overtuning;
 
 import java.util.Calendar;
+import java.util.TimeZone;
 
 public class Utils {
 	
@@ -25,7 +26,8 @@ public class Utils {
 		}
 	 
 	 
-	 public static String  get_date_start_today(){
+	 public static String  get_date_start_today()
+	 {
 			
 			
 	  	  Calendar fecha = Calendar.getInstance();	  
@@ -33,7 +35,7 @@ public class Utils {
 	      return actual_date;    	
 	  	
 			
-		}
+	}
 	 
 	 
 	 
@@ -44,6 +46,17 @@ public class Utils {
 	      return actual_date;   
 		 
 	 }
+	 
+	 public static String get_date_cl()
+	 {
+	        Calendar fecha = Calendar.getInstance();	        
+	       
+	        TimeZone timeZoneChile = TimeZone.getTimeZone("America/Santiago");
+	        fecha.setTimeZone(timeZoneChile);
+	        
+	        String actual_date = String.format("%1$tY-%1$tm-%1$td %1$tH:%1$tM:%1$tS", fecha);
+	        return actual_date;
+	  }
 	    
 	   
 	    
@@ -74,6 +87,35 @@ public class Utils {
 	            return null;
 	        }
 
+	    }
+	    
+	    public static String ValidacionCaudal(String dato) {
+	        if (dato != null && !dato.isEmpty()) {
+	            try {
+	                float f = Float.parseFloat(dato);
+	                if (f < 0)
+	                {
+	                    return "0.00";
+	                } else {
+	                    return String.format("%.2f", f);
+	                }
+	            } catch (NumberFormatException e) {
+	                // Manejar el caso en que 'dato' no es un número válido
+	                return null;
+	            }
+	        } else {
+	            return null;
+	        }
+	    }
+
+	    public static Float caudal_rule(Float caudal) {
+	        if (caudal == null) {
+	            return null;
+	        } else if (caudal < 0) {
+	            return (float) 0;
+	        } else {
+	            return caudal;
+	        }
 	    }
 		public static String get_date_lector() {
 			// TODO Auto-generated method stub

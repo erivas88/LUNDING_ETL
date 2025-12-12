@@ -14,11 +14,10 @@ public class Credenciales {
 	  }
       class MYSQL
       {
-		  
-		  
+		  		  
 			  static final  String URL = "jdbc:mysql://gpcumplimiento.cl:3306/gpcumpli_enlinea?noAccessToProcedureBodies=true&autoReconnect=true&useSSL=false";
-			  static final  String user = "gpcumpli_admin";
-			  static final  String pwd = "30cuY2[OAgAr";		  
+			  static final  String user = "gpcumpli_etl";
+			  static final  String pwd = "k4wv;^Wh%Caq";		  
 			  static final  String clase="com.mysql.jdbc.Driver";
 	   }
       class URL
